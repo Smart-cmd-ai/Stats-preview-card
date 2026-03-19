@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(233, 47%, 20%);
+    width: 100%;
+    height: auto;
+    font-family: "Inter";
+}
+.container{
+    margin-bottom: 50px;
+    margin-top: 100px;
+    width: 320px;
+    height: 700px;
+    background: hsl(244, 37%, 16%);
+    border-radius: 10px;
+}
+.big-image img{
+    width: 100%;
+    height: 220px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    text-align: center;
+}
+.section1 h1{
+    font-size: 25px;
+    padding: 22px 23px;
+    color: hsl(0, 0%, 100%);
+    font-weight: 600;
+    
+}
+.section1 p{
+    font-size: 12px;
+    padding: 0 25px;
+    line-height: 0.5cm;
+    color: hsla(0, 0%, 100%, 0.75);
+}
+span{
+    color: hsl(277, 64%, 61%);
+}
+.column{
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 22px;
+    font-weight: 600;
+}
+.over-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
